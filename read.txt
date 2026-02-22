@@ -1,0 +1,5 @@
+Python is a widely used general-purpose, high level programming language.
+It was initially designed by Guido van Rossum in 1991 and developed by Python Software Foundation.
+Python is object-oriented.
+Structure supports such concepts as polymorphism, operation overloading and
+multiple inheritance.
